@@ -26,20 +26,6 @@ Currently, I’m focusing on improving my **problem-solving skills** through **D
 
 ---
 
-### 📊 GitHub Stats  
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ArpitTripathi798&show_icons=true&theme=radical" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ArpitTripathi798&theme=radical" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArpitTripathi798&layout=compact&theme=radical" alt="Top Languages" />
-</p>
-
----
-
+--
 ⭐️ From [Arpit Tripathi](https://github.com/ArpitTripathi798)
