@@ -51,8 +51,7 @@
 - Built RESTful APIs and managed data using MongoDB  
 - Deployed full-stack application with complete functionality  
 
-🔗 Live: https://ai-resume-analyzer-nu-lemon.vercel.app/  
-💻 GitHub: https://github.com/ArpitTripathi798/Ai-Resume-Analyzer  
+
 
 ---
 
@@ -64,8 +63,6 @@
 - Designed responsive UI using React (Vite)  
 - Deployed frontend (Vercel) and backend (Render)  
 
-🔗 Live: https://url-shortner-khaki-ten.vercel.app/  
-💻 GitHub: https://github.com/ArpitTripathi798/Url-shortner  
 
 ---
 
@@ -76,9 +73,6 @@
 - Implemented secure authentication using JWT & bcrypt  
 - Developed REST APIs and integrated MongoDB  
 - Deployed full-stack app for production use  
-
-🔗 Live: https://job-tracker-two-ivory.vercel.app/  
-💻 GitHub: https://github.com/ArpitTripathi798/Job-Tracker  
 
 ---
 
